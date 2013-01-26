@@ -34,11 +34,3 @@
 **** TSA incident and/or SEC
 **** a) Visualizing relationships (coorelation between who and where, who and when via Simile Timeline chart) 
 **** b) Visualizing spatials (geospacial information)
-
-
-
-
-** RDF TUPLE generation
-*** Generate RDF tuples (e.g. buy (Mark Smith, guns))
-** Financial (SEC) domain
-*** Besides TSA.gov domain, a test in the SEC (def-14A or 10-K) data might be a good test site and easier to commercialize 
