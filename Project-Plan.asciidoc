@@ -19,7 +19,7 @@
 * Visualization
 ** References Books/Papers
 *** http://web.cs.gc.cuny.edu/~iicke/academic/icke_visual_analytics_review_2009.pdf[Visual Analytics: A Multifaceted Overview]
-*** www.flowingdata.com[Visualize This]
+*** http://www.flowingdata.com[Visualize This]
 ** Toolset
 *** GraphViz
 *** Protovis (Standford)
