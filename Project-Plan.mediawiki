@@ -1,0 +1,45 @@
+* Annotators
+** Define/enhance the current document/chain/entity extraction schema
+*** Leverage existing coref schema in David/Daniel's code
+*** U-Core / NIEM compatible
+*** Note: can reference the Identify Insight UMF schema as an example
+** Entity Extraction based on current languageware annotator and text analytics catalog for additional annotators such as the following. Just consume the annotator for object or places in the catalog and see how it cn work with our person annotator.
+*** (who) Name
+*** (what) Object
+*** (where) place
+*** Add data quality rules to enhance entity extraction
+*** Note: c.f. http://www-01.ibm.com/software/data/infosphere/identity-insight/
+** Coreference
+*** Identify same peope via rules (e.g. name, date of birth, physical features, addresses,identification numbers, biometrics, behaviorial patterns, email, other identifiers)
+*** Ported the rules from medical domain into law enforcement
+** RDF TUPLE generation
+*** Generate RDF tuples (e.g. buy (Mark Smith, guns))
+** Financial (SEC) domain  (may correlate with LinkedIn dataset)
+*** Besides TSA.gov domain, a test in the SEC (def-14A or 10-K) data might be a good test site and easier to commercialize 
+
+* Visualization
+** Book
+*** Visualize This (www.flowingdata.com)
+** Toolset
+*** GraphViz
+*** Protovis (Standford)
+*** Many Eyes
+*** R
+** Tasks
+*** Research visualization graphics that Datapresso(R) should include to show
+**** Visualizing patterns over Time (trending)
+**** Visualizing relationships (correlation)
+**** Spotting Difference (finding outlier)
+**** Visualizing Spatial relationship
+*** Pilot visualization of the Corpus we are using
+**** TSA incident and/or SEC
+**** a) Visualizing relationships (coorelation between who and where, who and when via Simile Timeline chart) 
+**** b) Visualizing spatials (geospacial information)
+
+
+
+
+** RDF TUPLE generation
+*** Generate RDF tuples (e.g. buy (Mark Smith, guns))
+** Financial (SEC) domain
+*** Besides TSA.gov domain, a test in the SEC (def-14A or 10-K) data might be a good test site and easier to commercialize 
