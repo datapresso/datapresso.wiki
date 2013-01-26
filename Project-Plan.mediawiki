@@ -16,7 +16,6 @@
 *** Generate RDF tuples (e.g. buy (Mark Smith, guns))
 ** Financial (SEC) domain  (may correlate with LinkedIn dataset)
 *** Besides TSA.gov domain, a test in the SEC (def-14A or 10-K) data might be a good test site and easier to commercialize 
-
 * Visualization
 ** Book
 *** Visualize This (www.flowingdata.com)
