@@ -17,8 +17,9 @@
 ** Financial (SEC) domain  (may correlate with LinkedIn dataset)
 *** Besides TSA.gov domain, a test in the SEC (def-14A or 10-K) data might be a good test site and easier to commercialize
 * Visualization
-** Book
-*** Visualize This (www.flowingdata.com)
+** References Books/Papers
+*** http://web.cs.gc.cuny.edu/~iicke/academic/icke_visual_analytics_review_2009.pdf[Visual Analytics: A Multifaceted Overview]
+*** www.flowingdata.com[Visualize This]
 ** Toolset
 *** GraphViz
 *** Protovis (Standford)
