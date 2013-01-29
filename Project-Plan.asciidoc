@@ -1,7 +1,7 @@
 * Annotators
 ** Define/enhance the current document/chain/entity extraction schema
 *** Leverage existing coref schema in David/Daniel's code
-*** U-Core / NIEM compatible
+*** http://tools.niem.gov/niemtools/viewer/DataModelViewer.iepd[U-Core / NIEM compatible]
 *** Note: can reference the Identify Insight UMF schema as an example
 ** Entity Extraction based on current languageware annotator and text analytics catalog for additional annotators such as the following. Just consume the annotator for object or places in the catalog and see how it cn work with our person annotator.
 *** (who) Name
