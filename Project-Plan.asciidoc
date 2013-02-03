@@ -1,37 +1,41 @@
 * Annotators
 ** Define/enhance the current document/chain/entity extraction schema
+*** Get familiar with the Travel Safety data domain, how travel incident is reported in media
 *** Leverage existing coref schema in David/Daniel's code
 *** http://tools.niem.gov/niemtools/viewer/DataModelViewer.iepd[U-Core / NIEM compatible]
 *** Note: can reference the Identify Insight UMF schema as an example
-** Entity Extraction based on current languageware annotator and text analytics catalog for additional annotators such as the following. Just consume the annotator for object or places in the catalog and see how it cn work with our person annotator.
+** Entity Extraction based on current languageware annotator and https://www.ibm.com/developerworks/mydeveloperworks/blogs/36db6433-2f12-4533-9c68-489067780bfd/entry/overview3?lang=en[text analytics catalog] for additional annotators such as the following. Just consume the annotator for object or places in the catalog and see how it cn work with our person annotator.
 *** (who) Name
-*** (what) Object
+*** (what) Object - e.g. travel incident type
 *** (where) place
 *** Add data quality rules to enhance entity extraction
 *** Note: c.f. http://www-01.ibm.com/software/data/infosphere/identity-insight/
 ** Coreference
-*** Identify same peope via rules (e.g. name, date of birth, physical features, addresses,identification numbers, biometrics, behaviorial patterns, email, other identifiers)
+*** Identify same people via rules (e.g. name, date of birth, physical features, addresses,identification numbers, biometrics, behavioral patterns, email, other identifiers)
 *** Ported the rules from medical domain into law enforcement
-** RDF TUPLE generation
+** (Optional) RDF TUPLE generation 
 *** Generate RDF tuples (e.g. buy (Mark Smith, guns))
-** Financial (SEC) domain  (may correlate with LinkedIn dataset)
+** (Optional) Financial (SEC) domain  (may correlate with LinkedIn dataset)
 *** Besides TSA.gov domain, a test in the SEC (def-14A or 10-K) data might be a good test site and easier to commercialize
-* Visualization
+* Content Presentation and Visualization
 ** References Books/Papers
 *** http://web.cs.gc.cuny.edu/~iicke/academic/icke_visual_analytics_review_2009.pdf[Visual Analytics: A Multifaceted Overview]
 *** http://www.flowingdata.com[Visualize This]
-** Toolset
+*** http://www.wikiviz.org/wiki/Tools
+** Determine Toolset to use
 *** GraphViz
 *** Protovis (Standford)
 *** Many Eyes
 *** R
 ** Tasks
-*** Research visualization graphics that Datapresso(R) should include to show
+*** Enhance the current Solr based Search UI as the Portal to search / present content
+*** Research visualization graphics that should be use to visualize travel incident data (based on the languageware entity extraction)
 **** Visualizing patterns over Time (trending)
 **** Visualizing relationships (correlation)
 **** Spotting Difference (finding outlier)
 **** Visualizing Spatial relationship
 *** Pilot visualization of the Corpus we are using
-**** TSA incident and/or SEC
-**** a) Visualizing relationships (coorelation between who and where, who and when via Simile Timeline chart) 
-**** b) Visualizing spatials (geospacial information)
+**** TSA incident corpus
+**** a) Visualizing relationships (correlation between who and where, who and when via Simile Timeline chart) 
+**** b) Visualizing spatial (geospacial information)
+**** c) Visualizing the conceptual content/hotspot of the corpus (based on a search query) in one image
