@@ -1,20 +1,29 @@
 * Annotators
-** Define/enhance the current document/chain/entity extraction schema
+** (TASK) Define/enhance the current document/chain/entity extraction schema
 *** Get familiar with the Travel Safety data domain, how travel incident is reported in media
 *** Leverage existing coref schema in David/Daniel's code
 *** http://tools.niem.gov/niemtools/viewer/DataModelViewer.iepd[U-Core / NIEM compatible]
+*** Key Entities in this schema would be
+**** Person Name
+**** Location/Place (can reference to Latitude/Longitude for future Geospacial analysis)
+***** Airport
+***** City/State/Country
+**** Relation (e.g. Cousin-of, SameAddress, etc)
+**** Action (e.g. Travel Incident Type)
+**** DateTime
 *** Note: can reference the Identify Insight UMF schema as an example
-** Entity Extraction based on current languageware annotator and https://www.ibm.com/developerworks/mydeveloperworks/blogs/36db6433-2f12-4533-9c68-489067780bfd/entry/overview3?lang=en[text analytics catalog] for additional annotators such as the following. Just consume the annotator for object or places in the catalog and see how it cn work with our person annotator.
+** (TASK) Entity Extraction based on current languageware annotator and https://www.ibm.com/developerworks/mydeveloperworks/blogs/36db6433-2f12-4533-9c68-489067780bfd/entry/overview3?lang=en[text analytics catalog] for additional annotators such as the following. Just consume the annotator for object or places in the catalog and see how it cn work with our person annotator.
 *** (who) Name
 *** (what) Object - e.g. travel incident type
 *** (where) place
 *** Add data quality rules to enhance entity extraction
 *** Note: c.f. http://www-01.ibm.com/software/data/infosphere/identity-insight/
-** Coreference
+** (TASK) Coreference
 *** Identify same people via rules (e.g. name, date of birth, physical features, addresses,identification numbers, biometrics, behavioral patterns, email, other identifiers)
 *** Ported the rules from medical domain into law enforcement
 ** (Optional) RDF TUPLE generation 
 *** Generate RDF tuples (e.g. buy (Mark Smith, guns))
+*** http://www.annotationframework.org/resources.html[Domeo Semantic annotation framework]
 ** (Optional) Financial (SEC) domain  (may correlate with LinkedIn dataset)
 *** Besides TSA.gov domain, a test in the SEC (def-14A or 10-K) data might be a good test site and easier to commercialize
 * Content Presentation and Visualization
@@ -24,7 +33,7 @@
 *** http://www.wikiviz.org/wiki/Tools
 ** Determine Toolset to use
 *** GraphViz
-*** Protovis (Standford)
+*** Protovis (Stanford)
 *** Many Eyes
 *** R
 ** Tasks
