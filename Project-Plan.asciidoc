@@ -31,6 +31,7 @@
 *** http://web.cs.gc.cuny.edu/~iicke/academic/icke_visual_analytics_review_2009.pdf[Visual Analytics: A Multifaceted Overview]
 *** http://www.flowingdata.com[Visualize This]
 *** http://www.wikiviz.org/wiki/Tools
+*** http://mldemos.b4silio.com/
 ** Determine Toolset to use
 *** GraphViz
 *** Protovis (Stanford)
