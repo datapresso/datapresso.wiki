@@ -1,5 +1,5 @@
 # Welcome to the datapresso wiki!
 
-* [Project Plan](./Project Plan)
-* [Data Sources](./Data Sources)
-* [References](References)
+* [Project Plan](./wiki/Project Plan)
+* [Data Sources](./wiki/Data Sources)
+* [References](./wiki/References)
