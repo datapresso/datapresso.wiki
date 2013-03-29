@@ -1,0 +1,2 @@
+* [Crags Rhinehart's ECM Blog"](http://craigrhinehart.wordpress.com/)
+* [LanguageWare Resource Workbench Discussion Forum](http://www.ibm.com/developerworks/forums/forumfilter.jspa?forumID=1045&start=0&filter=answered)
