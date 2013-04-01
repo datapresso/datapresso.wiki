@@ -1,2 +1,5 @@
 * [Crags Rhinehart's ECM Blog"](http://craigrhinehart.wordpress.com/)
 * [LanguageWare Resource Workbench Discussion Forum](http://www.ibm.com/developerworks/forums/forumfilter.jspa?forumID=1045&start=0&filter=answered)
+* [LanguageWare Resource Workbench Discussion Forum (new)](
+https://www.ibm.com/developerworks/mydeveloperworks/groups/service/forum/topics?communityUuid=6adead21-9991-44f6-bdbb-baf0d2e8a673&ps=10&page=0)
+* [IBM Content Analytics Studio (this is the new nme of LanguageWare)](http://www.ibm.com/developerworks/forums/forum.jspa?forumID=2153&start=0)
