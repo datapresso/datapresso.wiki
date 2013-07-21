@@ -5,3 +5,4 @@ https://www.ibm.com/developerworks/mydeveloperworks/groups/service/forum/topics?
 * [IBM Content Analytics Studio (this is the new nme of LanguageWare)](http://www.ibm.com/developerworks/forums/forum.jspa?forumID=2153&start=0)
 * [Setinel Visualization Tool (tutorial videos on visualization)] (http://www.fmsasg.com/LinkAnalysis/Videos/)
 * [MIT Technology Review] (http://www.technologyreview.com/news/513956/building-a-picture-of-the-bomb-suspects-through-social-network-analysis/)
+* [IBM SystemG (a comprehensive visualization library for big data)] (http://systemg.ibm.com/index.html)
