@@ -5,3 +5,4 @@
 * [R](http://www.r-project.org/) - General statistical/visualization software, most popular
 * [Beautiful Soup](http://www.crummy.com/software/BeautifulSoup/#Download) - Website scraping tool to extract HTML via Python
 * [GAPMinder](http://www.gapminder.org/) - Prof Hans Rosslyn's site for visualization world data
+* [Gephi](https://gephi.org/) - Open source social network analysis and visual analytics tool
