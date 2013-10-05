@@ -8,3 +8,4 @@ https://www.ibm.com/developerworks/mydeveloperworks/groups/service/forum/topics?
 * [IBM SystemG (a comprehensive visualization library for big data)] (http://systemg.ibm.com/index.html)
 * [Big Data Analytics - R + Python](http://datacommunitydc.org/blog/2013/05/stepping-up-to-big-data-with-r-and-python/)
 * [Interactive Map of Movie Database - showing relation/correlation](http://www2.research.att.com/~yifanhu/MovieMap/index.html)
+* [MIT Center for Collective Intelligence] (http://cci.mit.edu/publications/index.html)
