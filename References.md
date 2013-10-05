@@ -7,3 +7,4 @@ https://www.ibm.com/developerworks/mydeveloperworks/groups/service/forum/topics?
 * [MIT Technology Review] (http://www.technologyreview.com/news/513956/building-a-picture-of-the-bomb-suspects-through-social-network-analysis/)
 * [IBM SystemG (a comprehensive visualization library for big data)] (http://systemg.ibm.com/index.html)
 * [Big Data Analytics - R + Python](http://datacommunitydc.org/blog/2013/05/stepping-up-to-big-data-with-r-and-python/)
+* [Interactive Map of Movie Database - showing relation/correlation](http://www2.research.att.com/~yifanhu/MovieMap/index.html)
