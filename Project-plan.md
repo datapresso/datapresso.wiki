@@ -1,5 +1,4 @@
 #Datapresso Decision Support System (QA)
-## Goals
 * Comply with Contextual Based Computing 
      * How to define contexts (what are the facets of a context:  e.g. tempora, geospacial etc)
      * How to use contexts to reduce ambiguity
