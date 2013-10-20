@@ -10,5 +10,6 @@ https://www.ibm.com/developerworks/mydeveloperworks/groups/service/forum/topics?
 * [Big Data Analytics - R + Python](http://datacommunitydc.org/blog/2013/05/stepping-up-to-big-data-with-r-and-python/)
 * [Interactive Map of Movie Database - showing relation/correlation](http://www2.research.att.com/~yifanhu/MovieMap/index.html)
 * [MIT Center for Collective Intelligence] (http://cci.mit.edu/publications/index.html)
+
 ## Books
 1. Serge Abiteboul et.al.,  Web Data Management, Cambridge University Press,  2012, ISBN 978-1-107-01243-1
