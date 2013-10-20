@@ -1,7 +1,7 @@
 #Datapresso Decision Support System (QA)
 ## Goals
 * Comply with Contextual Based Computing 
-     * How to define contexts (what are the facets of a context:  e.g. timeline, location etc)
+     * How to define contexts (what are the facets of a context:  e.g. tempora, geospacial etc)
      * How to use contexts to reduce ambiguity
      * How to leverage context to increase system accuracy in question answering
 * Create the decision support system
@@ -17,6 +17,9 @@
      * Medical q & a
      * Negotiation decision support
      * Risk based security decision support
+* Knowledge Sources
+     * [Yago Ontologies] (http://mpii.de/yago)
+     * DBPedia
 * Tools
      * Search: Solr, Nutch, Python
      * Decison Support: Drool, Weka, [Cognitive Foundry](http://foundry.sandia.gov/publications/SAND2008-2163C.pdf), Apache Mahout, JRules, etc
