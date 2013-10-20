@@ -14,4 +14,4 @@
 *** statistical / machine learning based
 * Tools
 ** Search: Solr, Nutch, Python
-** Decison Support: Drool, Weka, [Cognitive Foundry](http://foundry.sandia.gov/publications/SAND2008-2163C.pdf), Apache Mahout, JRules, etc
+** Decison Support: Drool, Weka, [Cognitive Foundry : http://foundry.sandia.gov/publications/SAND2008-2163C.pdf], Apache Mahout, JRules, etc
