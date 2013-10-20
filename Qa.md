@@ -1,1 +1,1 @@
-* [Watson Medical Research Use Case](http://asmarterplanet.com/blog/2013/10/md-anderson-cancer-center-plans-to-use-ibm-watson-to-help-eradicate-cancer.html)
+* [Watson Use Case in Cancer Research](http://asmarterplanet.com/blog/2013/10/md-anderson-cancer-center-plans-to-use-ibm-watson-to-help-eradicate-cancer.html)
