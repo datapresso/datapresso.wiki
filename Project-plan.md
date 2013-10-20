@@ -9,9 +9,14 @@
      * How to interface with data sources
            * Create interface with search system (Solr)
            * Crawl content from both structured or unstructured sources
-     * How to represent and utilize knowledge bases
+     * How to extract and represent knowledge bases
+           * automatic extraction of knowledge from text (similar to Watson Prismatic) 
            * rule based
            * statistical / machine learning based
+* Use Cases
+     * Medical q & a
+     * Negotiation decision support
+     * Risk based security decision support
 * Tools
      * Search: Solr, Nutch, Python
      * Decison Support: Drool, Weka, [Cognitive Foundry](http://foundry.sandia.gov/publications/SAND2008-2163C.pdf), Apache Mahout, JRules, etc
