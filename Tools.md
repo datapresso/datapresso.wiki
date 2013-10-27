@@ -6,3 +6,4 @@
 * [Beautiful Soup](http://www.crummy.com/software/BeautifulSoup/#Download) - Website scraping tool to extract HTML via Python
 * [GAPMinder](http://www.gapminder.org/) - Prof Hans Rosslyn's site for visualization world data
 * [Gephi](https://gephi.org/) - Open source social network analysis and visual analytics tool
+* [IBM BigInsights Starter Edition](http://www-01.ibm.com/software/data/infosphere/biginsights/quick-start/) - Big Data Analytic Software (this is the free edition)
