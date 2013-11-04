@@ -7,3 +7,4 @@
 * [GAPMinder](http://www.gapminder.org/) - Prof Hans Rosslyn's site for visualization world data
 * [Gephi](https://gephi.org/) - Open source social network analysis and visual analytics tool
 * [IBM BigInsights Starter Edition](http://www-01.ibm.com/software/data/infosphere/biginsights/quick-start/) - Big Data Analytic Software (this is the free edition)
+* [IBM Multimedia Analysis and Retrieval System (IMARS)](https://www.ibm.com/developerworks/community/groups/service/html/communityview?communityUuid=7dc62548-8bc8-42c4-b2e9-150dde7c649a)
