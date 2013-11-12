@@ -13,3 +13,6 @@ https://www.ibm.com/developerworks/mydeveloperworks/groups/service/forum/topics?
 
 ## Books
 1. Serge Abiteboul et.al.,  Web Data Management, Cambridge University Press,  2012, ISBN 978-1-107-01243-1
+2. Wes McKinney, Python for Data Analysis, O'Reilly, 2012
+3. Rachel Schutt & Cathy O'Neil, Doing Data Science,O'Reilly, 2013
+4. Q.Ethan McCallum et.al, Bad Data Handbook, O'Reilly, 2012
