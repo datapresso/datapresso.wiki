@@ -4,3 +4,5 @@
 * [Verbnet](http://verbs.colorado.edu/~mpalmer/projects/verbnet/downloads.html)
 * [Yago](http://www.mpi-inf.mpg.de/yago-naga/yago/)
 * [NTSB Aviation Accident Data] (http://catalog.data.gov/dataset/ntsb-aviation-accident-database-extract-of-aviation-accident-records-since-1982-)
+* [SEC Edgar Financial Data]
+** [Edgar Guide > http://www.sec.gov/investor/pubs/edgarguide.htm]
