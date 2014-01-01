@@ -13,6 +13,7 @@
            * rule based
            * statistical / machine learning based
 * Use Cases
+     * [Exec Compensation](Exec Compensation)
      * Medical q & a
      * Negotiation decision support
      * Risk based security decision support
