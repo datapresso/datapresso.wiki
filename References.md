@@ -5,6 +5,7 @@
 https://www.ibm.com/developerworks/mydeveloperworks/groups/service/forum/topics?communityUuid=6adead21-9991-44f6-bdbb-baf0d2e8a673&ps=10&page=0)
 * [IBM Content Analytics Studio (this is the new nme of LanguageWare)](http://www.ibm.com/developerworks/forums/forum.jspa?forumID=2153&start=0)
 * [Setinel Visualization Tool (tutorial videos on visualization)] (http://www.fmsasg.com/LinkAnalysis/Videos/)
+* [DataViz - Drupal visualization module](http://www.dataviz.org/)
 * [MIT Technology Review] (http://www.technologyreview.com/news/513956/building-a-picture-of-the-bomb-suspects-through-social-network-analysis/)
 * [IBM SystemG (a comprehensive visualization library for big data)] (http://systemg.ibm.com/index.html)
 * [Big Data Analytics - R + Python](http://datacommunitydc.org/blog/2013/05/stepping-up-to-big-data-with-r-and-python/)
