@@ -5,4 +5,4 @@
 * [References](./wiki/References)
 * [Tools] (./wiki/Tools)
 * [Development Environments] (./wiki/DevTools)
-* [QA System Use Cases] (./wiki/QA)
+* [QA System Use Cases] (./QA)
