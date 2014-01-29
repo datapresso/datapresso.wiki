@@ -1,6 +1,7 @@
 # Welcome to the datapresso wiki!
-* [Project Timeline](./Timeline)
+* [Project Timeline](./Timeline) (To be updated)
 * [Project Plan](./Project Plan)
+* [Tasks](./Tasks)
 * [Data Sources](./Data Sources)
 * [References](./References)
 * [Tools] (./Tools)
