@@ -18,8 +18,9 @@ https://www.ibm.com/developerworks/mydeveloperworks/groups/service/forum/topics?
 * [Alfresco 4 and Lucene/Solr integration](http://ecmstuff.blogspot.com/2012/05/getting-going-with-solr-in-alfresco-4.html)
 * [Indri Search Engine - for passage search](http://www.lemurproject.org/)
 
-## Books
+## Books / Trainings
 1. Serge Abiteboul et.al.,  Web Data Management, Cambridge University Press,  2012, ISBN 978-1-107-01243-1
 2. Wes McKinney, Python for Data Analysis, O'Reilly, 2012
 3. Rachel Schutt & Cathy O'Neil, Doing Data Science,O'Reilly, 2013
 4. Q.Ethan McCallum et.al, Bad Data Handbook, O'Reilly, 2012
+5. [Machine Learning](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=MachineLearning)
