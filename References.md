@@ -16,6 +16,7 @@ https://www.ibm.com/developerworks/mydeveloperworks/groups/service/forum/topics?
 * [IBM Watson Youtube Channel](http://www.youtube.com/user/IBMWatsonSolutions)
 * [Semantic/Data Science Community](http://semanticommunity.info/)
 * [Alfresco 4 and Lucene/Solr integration](http://ecmstuff.blogspot.com/2012/05/getting-going-with-solr-in-alfresco-4.html)
+* [Indri Search Engine - for passage search](http://www.lemurproject.org/)
 
 ## Books
 1. Serge Abiteboul et.al.,  Web Data Management, Cambridge University Press,  2012, ISBN 978-1-107-01243-1
