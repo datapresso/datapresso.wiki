@@ -24,3 +24,4 @@ https://www.ibm.com/developerworks/mydeveloperworks/groups/service/forum/topics?
 3. Rachel Schutt & Cathy O'Neil, Doing Data Science,O'Reilly, 2013
 4. Q.Ethan McCallum et.al, Bad Data Handbook, O'Reilly, 2012
 5. [Machine Learning](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=MachineLearning)
+6. Mark Last, Abraham Kandel eds, Fighting Terror, World Scientific,  Series in Machine Perception Artificial Intelligence Vol 65, 2005
