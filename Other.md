@@ -16,6 +16,7 @@
 * Research into entity extraction tools (e.g. UIMAFit or Gate). Evaluate their integration
 * Leverage the current LanguageWare annotators and enhance the rules to produce higher quality annotators
 * Evaluate UIMA RUTA as a potential tool to replace LanguageWare 
+* Capability to allow End User to add specific entity into the Dictionary with proper context if it wasn't detected before (learning capability)
 * Goal: consolidate and create a reusable annotator library based on UIMA
 
 
