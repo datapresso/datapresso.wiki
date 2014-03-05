@@ -11,3 +11,6 @@
 * Machine Learning/Data Mining Libraries
      * Primary Focus: [Cognitive Foundary] (http://foundry.sandia.gov/)
      * [WEKA] (http://www.cs.waikato.ac.nz/ml/weka/)
+
+* Integrated DEV server deployment environment
+     * [BigDataX hosted in IBM BlueMix Cloud](https://ace.ng.bluemix.net/?ssoLogout=true#/home) 
