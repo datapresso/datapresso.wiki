@@ -7,6 +7,7 @@
 * SEC Edgar Financial Data
   * [Edgar Guide](http://www.sec.gov/investor/pubs/edgarguide.htm)
   * [Edgar Search](http://www.sec.gov/edgar/searchedgar/companysearch.html)
+
 # Visual Analytics Dataset
 * [VAST challenges and data repository](http://www.cs.umd.edu/hcil/vastchallenge/)
 * [Enron Email Dataset](http://www.cs.cmu.edu/~./enron/)
