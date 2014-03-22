@@ -7,8 +7,10 @@
 * SEC Edgar Financial Data
   * [Edgar Guide](http://www.sec.gov/investor/pubs/edgarguide.htm)
   * [Edgar Search](http://www.sec.gov/edgar/searchedgar/companysearch.html)
+* [Kaggle Predictive Modeling Competition](http://www.kaggle.com/solutions/competitions)
 
 # Visual Analytics Dataset
 * [VAST challenges and data repository](http://www.cs.umd.edu/hcil/vastchallenge/)
 * [Enron Email Dataset](http://www.cs.cmu.edu/~./enron/)
 * [Titanic Survival Decision Tree](https://bigml.com/user/rachel/gallery/model/5182d391ce5680547f0000f4)
+* [OCIWeave tool](http://oicweave.org/)
