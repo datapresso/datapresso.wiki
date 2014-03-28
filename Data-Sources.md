@@ -7,6 +7,7 @@
 * SEC Edgar Financial Data
   * [Edgar Guide](http://www.sec.gov/investor/pubs/edgarguide.htm)
   * [Edgar Search](http://www.sec.gov/edgar/searchedgar/companysearch.html)
+  * [ISS Exec Comp](http://www.issgovernance.com/files/ISSExecCompAnalytics.pdf)
 * [Kaggle Predictive Modeling Competition](http://www.kaggle.com/solutions/competitions)
 * [Data.gov chanllenges](http://www.data.gov/safety/page/safety-federal-government-challenges-related-safety)
 
