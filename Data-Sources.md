@@ -10,6 +10,7 @@
   * [ISS Exec Comp](http://www.issgovernance.com/files/ISSExecCompAnalytics.pdf)
 * [Kaggle Predictive Modeling Competition](http://www.kaggle.com/solutions/competitions)
 * [Data.gov chanllenges](http://www.data.gov/safety/page/safety-federal-government-challenges-related-safety)
+* [National Archive](https://archive.org/stream/nationalgeograp321917nati/nationalgeograp321917nati_djvu.txt)
 
 # Visual Analytics Dataset
 * [VAST challenges and data repository](http://www.cs.umd.edu/hcil/vastchallenge/)
