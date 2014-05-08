@@ -1,25 +1,7 @@
-#Datapresso Decision Support System (QA)
-* Comply with Contextual Based Computing 
-     * How to define contexts (what are the facets of a context:  e.g. tempora, geospacial etc)
-     * How to use contexts to reduce ambiguity
-     * How to leverage context to increase system accuracy in question answering
-* Create the decision support system
-     * How to make inference
-     * How to interface with data sources
-           * Create interface with search system (Solr)
-           * Crawl content from both structured or unstructured sources
-     * How to extract and represent knowledge bases
-           * automatic extraction of knowledge from text (similar to Watson Prismatic) 
-           * rule based
-           * statistical / machine learning based
-* Use Cases
-     * [Exec Compensation](Exec Compensation)
-     * Medical q & a
-     * Negotiation decision support
-     * Risk based security decision support
-* Knowledge Sources
-     * [Yago Ontologies] (http://mpii.de/yago)
-     * DBPedia
-* Tools
-     * Search: Solr, Nutch, Python
-     * Decison Support: Drool, Weka, [Cognitive Foundry](http://foundry.sandia.gov/publications/SAND2008-2163C.pdf), Apache Mahout, JRules, etc
+#Datapresso Financial Filing System
+* Analyze 8-K and DEF-14A filing structure and format  now - 6/30/14
+* Design system architecture (social monitoring system) now - 6/30/14
+* Develop 8-K entity extraction annotators xx - 7/30/14
+* Develop Compensation Table Analysis Engine via UIMA - 8/30/14
+* Develop SEC filing crawling and monitor subsystem
+* Develop 8-K Content Search (Solr and Indri)
