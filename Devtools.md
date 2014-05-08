@@ -2,7 +2,9 @@
      * Eclipse (Juno or 4.x).
 
 * Source Control Tools
-     * [ToitorseGit] (https://code.google.com/p/tortoisegit/)
+     *Primary Focus: [EGit/Jazz]( https://hub.jazz.net/tutorials/clients#connectegit)
+     * [Source Repository:](https://hub.jazz.net/project/datapresso/dp/overview)
+     *[ToitorseGit] (https://code.google.com/p/tortoisegit/)
 
 * Entity Extraction
      * (open source) [Apache RUTA] (http://uima.apache.org/ruta.html)
