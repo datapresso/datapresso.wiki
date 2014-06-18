@@ -20,6 +20,9 @@ https://www.ibm.com/developerworks/mydeveloperworks/groups/service/forum/topics?
 * [IBM Watson Demo in Oncology Treatment](https://www.youtube.com/watch?v=HZsPc0h_mtM)
 * [Data Watch + Stream Computing](http://at.datawatch.com/desktop-trial)
 
+##Tools
+* [TweetChat](http://twubs.com/datapresso?justJoined)
+
 ## Books / Trainings
 1. Serge Abiteboul et.al.,  Web Data Management, Cambridge University Press,  2012, ISBN 978-1-107-01243-1
 2. Wes McKinney, Python for Data Analysis, O'Reilly, 2012
