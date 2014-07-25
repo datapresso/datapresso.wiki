@@ -4,9 +4,9 @@
 * [Verbnet](http://verbs.colorado.edu/~mpalmer/projects/verbnet/downloads.html)
 * [Yago](http://www.mpi-inf.mpg.de/yago-naga/yago/)
 * Travel Data
-** [NTSB Aviation Accident Data] (http://catalog.data.gov/dataset/ntsb-aviation-accident-database-extract-of-aviation-accident-records-since-1982-)
-** [Live Flight](http://www.flightradar24.com/JST678/3c9bc8f)
-** [Live Marine](https://www.marinetraffic.com/en/)
+  * [NTSB Aviation Accident Data] (http://catalog.data.gov/dataset/ntsb-aviation-accident-database-extract-of-aviation-accident-records-since-1982-)
+  * [Live Flight](http://www.flightradar24.com/JST678/3c9bc8f)
+  * [Live Marine](https://www.marinetraffic.com/en/)
 * SEC Edgar Financial Data
   * [Edgar Guide](http://www.sec.gov/investor/pubs/edgarguide.htm)
   * [Edgar Search](http://www.sec.gov/edgar/searchedgar/companysearch.html)
