@@ -5,8 +5,8 @@
 * [Yago](http://www.mpi-inf.mpg.de/yago-naga/yago/)
 * Travel Data
 ** [NTSB Aviation Accident Data] (http://catalog.data.gov/dataset/ntsb-aviation-accident-database-extract-of-aviation-accident-records-since-1982-)
-** http://www.flightradar24.com/JST678/3c9bc8f  (live flight)
-** https://www.marinetraffic.com/en/ (live marine)
+** [Live Flight](http://www.flightradar24.com/JST678/3c9bc8f)
+** [Live Marine](https://www.marinetraffic.com/en/)
 * SEC Edgar Financial Data
   * [Edgar Guide](http://www.sec.gov/investor/pubs/edgarguide.htm)
   * [Edgar Search](http://www.sec.gov/edgar/searchedgar/companysearch.html)
@@ -14,6 +14,9 @@
 * [Kaggle Predictive Modeling Competition](http://www.kaggle.com/solutions/competitions)
 * [Data.gov chanllenges](http://www.data.gov/safety/page/safety-federal-government-challenges-related-safety)
 * [National Archive](https://archive.org/stream/nationalgeograp321917nati/nationalgeograp321917nati_djvu.txt)
+
+# Data Exchange sites
+* [Schema.gov](http://schema.gov)
 
 # Visual Analytics Dataset
 * [VAST challenges and data repository](http://www.cs.umd.edu/hcil/vastchallenge/)
