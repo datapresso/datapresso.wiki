@@ -15,7 +15,7 @@
 * [Kaggle Predictive Modeling Competition](http://www.kaggle.com/solutions/competitions)
 * [Data.gov chanllenges](http://www.data.gov/safety/page/safety-federal-government-challenges-related-safety)
 * [National Archive](https://archive.org/stream/nationalgeograp321917nati/nationalgeograp321917nati_djvu.txt)
-* [Web 1T 5-gram Site: Google/UPenn](https://catalog.ldc.upenn.edu/LDC2006T13)
+* [Web 1T 5-gram Site: Google/UPenn - Linguistic Data Consortium (LDC)](https://catalog.ldc.upenn.edu/LDC2006T13)
 
 # Data Exchange sites
 * [Schema.gov](http://schema.gov)
