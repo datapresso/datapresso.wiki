@@ -17,6 +17,15 @@
 * [National Archive](https://archive.org/stream/nationalgeograp321917nati/nationalgeograp321917nati_djvu.txt)
 * [Web 1T 5-gram Site: Google/UPenn - Linguistic Data Consortium (LDC)](https://catalog.ldc.upenn.edu/LDC2006T13)
 * [Internet archive data](https://archive.org/details/2015_reddit_comments_corpus)
+* [Canada Open Data](http://open.canada.ca)
+* [UK open data](http://data.gov.uk)
+* [US Census](http://www.census.gov)
+* [NASA Data](http://data.nasa.gov)
+* [Worldbank](http://data.worldbank.org)
+* [Knoema Data - collection of data from many sites including data.gov etc](http://knoema.com/atlas)
+* [Quandl Data - crowd sourced numeric data](http://www.quandl.com)
+* [Exversion - crowd sourced data with version control and hosting](https://exversion.com/)
+* [OpenStreet Spatial Data](https://www.openstreetmap.org/#map=5/51.500/-0.100)
 
 # Data Exchange sites
 * [Schema.gov](http://schema.gov)
