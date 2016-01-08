@@ -27,6 +27,7 @@
 * [Exversion - crowd sourced data with version control and hosting](https://exversion.com/)
 * [OpenStreet Spatial Data](https://www.openstreetmap.org/#map=5/51.500/-0.100)
 * [United Nations Drug etc](https://data.unodc.org/#state:0)
+* [San Francisco city open data](https://data.sfgov.org/)
 
 # Data Exchange sites
 * [Schema.gov](http://schema.gov)
