@@ -3,6 +3,9 @@
 * [Wordnet](http://wordnet.princeton.edu/)
 * [Verbnet](http://verbs.colorado.edu/~mpalmer/projects/verbnet/downloads.html)
 * [Yago](http://www.mpi-inf.mpg.de/yago-naga/yago/)
+* Incident Data
+  * [Public Intelligence](http://publicintelligence.net/ufouo-tsa-transportation-suspicious-incident-report-tsir-august-2010/)
+  * [Global Incident Map](http://globalincidentmap.com/incidents.php?typeid=1 (paid))
 * Travel Data
   * [NTSB Aviation Accident Data] (http://catalog.data.gov/dataset/ntsb-aviation-accident-database-extract-of-aviation-accident-records-since-1982-)
   * [Live Flight](http://www.flightradar24.com/JST678/3c9bc8f)
