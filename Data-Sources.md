@@ -34,6 +34,8 @@
 
 # Data Exchange sites
 * [Schema.gov](http://schema.gov)
+* [Research Data Share](https://figshare.com/browse)
+* [How to share data with Statistician](https://github.com/jtleek/datasharing)
 
 # Visual Analytics Dataset
 * [VAST challenges and data repository](http://www.cs.umd.edu/hcil/vastchallenge/)
