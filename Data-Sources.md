@@ -32,6 +32,8 @@
 * [United Nations Drug etc](https://data.unodc.org/#state:0)
 * [San Francisco city open data](https://data.sfgov.org/)
 
+# QA Data Set
+* [CNN/Daily Mail](https://github.com/deepmind/rc-data)
 # Data Exchange sites
 * [Schema.gov](http://schema.gov)
 * [Research Data Share](https://figshare.com/browse)
