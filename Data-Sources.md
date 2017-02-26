@@ -31,6 +31,7 @@
 * [OpenStreet Spatial Data](https://www.openstreetmap.org/#map=5/51.500/-0.100)
 * [United Nations Drug etc](https://data.unodc.org/#state:0)
 * [San Francisco city open data](https://data.sfgov.org/)
+* [NLTK Data Sources including movie review](http://www.nltk.org/nltk_data/)
 
 # QA Data Set
 * [CNN/Daily Mail](https://github.com/deepmind/rc-data)
