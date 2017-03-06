@@ -35,6 +35,7 @@
 
 # QA Data Set
 * [CNN/Daily Mail](https://github.com/deepmind/rc-data)
+* [Watson 1001](https://dreamtolearn.com/ryan/1001_datasets)
 
 # Data Exchange sites
 * [Schema.gov](http://schema.gov)
