@@ -3,7 +3,8 @@
 * [Wordnet](http://wordnet.princeton.edu/)
 * [Verbnet](http://verbs.colorado.edu/~mpalmer/projects/verbnet/downloads.html)
 * [Yago](http://www.mpi-inf.mpg.de/yago-naga/yago/)
-* Consumer Complaints Data](https://www.consumerfinance.gov/data-research/consumer-complaints/#download-the-data)
+* Consumer Complaints Data
+  * [ConsumerFinance.gov](https://www.consumerfinance.gov/data-research/consumer-complaints/#download-the-data)
 * Incident Data
   * [Public Intelligence](http://publicintelligence.net/ufouo-tsa-transportation-suspicious-incident-report-tsir-august-2010/)
   * [Global Incident Map](http://globalincidentmap.com/incidents.php?typeid=1 (paid))
