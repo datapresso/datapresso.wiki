@@ -38,6 +38,8 @@
 # QA Data Set
 * [CNN/Daily Mail](https://github.com/deepmind/rc-data)
 * [Watson 1001](https://dreamtolearn.com/ryan/1001_datasets)
+* [Standard Q/A Data set - Squad](https://rajpurkar.github.io/SQuAD-explorer/)
+* [30M QA Factoid Data set](http://agarciaduran.org/index.php/2016/02/20/data-set/)
 
 # Data Exchange sites
 * [Schema.gov](http://schema.gov)
