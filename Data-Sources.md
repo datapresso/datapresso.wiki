@@ -3,6 +3,8 @@
 * [Wordnet](http://wordnet.princeton.edu/)
 * [Verbnet](http://verbs.colorado.edu/~mpalmer/projects/verbnet/downloads.html)
 * [Yago](http://www.mpi-inf.mpg.de/yago-naga/yago/)
+* Education Data
+  * [Education Statistics](https://nces.ed.gov/programs/digest/current_tables.asp)
 * Consumer Complaints Data
   * [ConsumerFinance.gov](https://www.consumerfinance.gov/data-research/consumer-complaints/#download-the-data)
 * Incident Data
